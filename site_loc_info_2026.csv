@@ -1,0 +1,9 @@
+state,site_full_name,site_abbr,contact_name,site_address,site_lat,site_long,navigation_link,orientation,ground_cover
+NJ,Ashley Farms,SA,Scott Ashley,"25 Hillside Ave, Flanders NJ",40.843856,-74.688403,https://maps.app.goo.gl/NWbZ3JyLtuCkNVJv6,East-West,Bare Ground
+NJ,Melick's Town Farm,PM,Peter Melick,"170 Oldwick Rd, Oldwick NJ",40.664316,-74.747775,https://maps.app.goo.gl/ELfAyxFe932L6SjDA,North-South,Bare Ground
+NJ,Central Valley Farm,BH,Brian Huff,"12 Huff Ln, Asbury NJ",40.67584,-75.03399,https://maps.app.goo.gl/WFfL1jpUUyQNxFoS9,North-South,Bare Ground
+NJ,Sweet Valley Farm,GP,George Perehinys,43 Garboski Rd Stockton NJ,40.428566,-74.893113,https://maps.app.goo.gl/Nih4EFuVgpzbRnpw7,North-South,Bare Ground
+NJ,High Crop Farm,MS,Matt Stiles,"208 Carranza Rd, Tabernacle NJ",39.8355686,-74.7030864,https://maps.app.goo.gl/Ti3GYKDUiaTSRuc76,East-West,Landscape fabric
+NJ,Specca Farms,SS,Stephen Specca,"870 Jacksonville-Mt Holly Rd, Bordentown NJ",40.0345705,-74.7673501,https://maps.app.goo.gl/Uhc2B3n9oqLiqxAV6,North-South,Bare soil
+NJ,Stella Farms,BS,Barbara Stella,"459 New Freedom Rd, Berlin NJ",39.7693899,-74.9302081,https://maps.app.goo.gl/Bd6U2ng29HyvssHb8,East-West,Landscape fabric
+NJ,Muth Family Farms,BM,Bob Muth,"1640 Pitman Downer Rd, Williamstown NJ",39.705303,-75.058156,https://maps.app.goo.gl/U7V6LVoViULHNDT78,North-South,Bare ground
