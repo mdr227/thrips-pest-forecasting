@@ -1,0 +1,13 @@
+name: ansc597
+channels:
+  - defaults
+dependencies:
+  - scikit-learn
+  - python=3.12
+  - matplotlib
+  - numpy
+  - pandas
+  - openpyxl
+  - yaml
+  - pyyaml
+prefix: C:\Users\mykal\miniconda3\envs\ansc597
