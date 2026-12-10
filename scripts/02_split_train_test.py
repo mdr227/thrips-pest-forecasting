@@ -373,3 +373,23 @@ importance = pd.Series(reg.feature_importances_, index=features).sort_values()
 print(importance.round(2))
 importance.plot.barh()
 plt.show()
+
+
+from sklearn.metrics import precision_score, recall_score, f1_score
+
+# --- Cross-validation (out-of-fold, training sites) ---
+pred_present_oof = (oof_p >= 0.5).astype(int)
+
+print("Cross validation (training sites)")
+print(f"Precision: {precision_score(y_present, pred_present_oof, zero_division=0):.2f}")
+print(f"Recall:    {recall_score(y_present, pred_present_oof, zero_division=0):.2f}")
+print(f"F1:        {f1_score(y_present, pred_present_oof, zero_division=0):.2f}")
+
+# --- Test set (held-out sites) ---
+present_test = (y_test > 0).astype(int)
+pred_present_test = (p_test >= 0.5).astype(int)
+
+print("\nTest (new sites)")
+print(f"Precision: {precision_score(present_test, pred_present_test, zero_division=0):.2f}")
+print(f"Recall:    {recall_score(present_test, pred_present_test, zero_division=0):.2f}")
+print(f"F1:        {f1_score(present_test, pred_present_test, zero_division=0):.2f}")
